@@ -1,0 +1,15 @@
+.dagilim { display: grid; padding: 6px 0 4px; }
+.dagilim button { display: grid; grid-template-columns: 36px minmax(0, 210px) minmax(56px, 1fr) 26px; align-items: center; gap: 8px; height: 25px; padding: 0 12px; text-align: left; }
+.dagilim button > b { color: #cbb8ff; font-size: 11px; }
+.dagilim button > span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dagilim button:hover { background: rgba(139,98,255,.08); }
+.dagilim [aria-pressed=true] { color: #fff; background: var(--secili); box-shadow: inset 3px 0 0 var(--vurgu); }
+.dagilim .n { text-align: right; font-weight: 700; color: var(--parlak); } .dagilim .sifir { font-weight: 400; color: var(--soluk); }
+.cubuk { display: flex; gap: 2px; height: 9px; } .cubuk i { min-width: 3px; height: 100%; } .cubuk i:last-child { border-radius: 0 3px 3px 0; }
+:is(.cubuk, .lejant) .kritik { background: var(--kritik); } :is(.cubuk, .lejant) .yuksek { background: var(--yuksek); } :is(.cubuk, .lejant) .orta { background: var(--orta); } :is(.cubuk, .lejant) .dusuk { background: var(--dusuk); }
+.lejant { display: flex; gap: 14px; padding: 5px 12px 9px; font-size: 11.5px; color: var(--soluk); } .lejant span { display: flex; align-items: center; gap: 5px; } .lejant i { width: 9px; height: 9px; border-radius: 2px; }
+.saglik-ust { flex: none; display: grid; grid-template-columns: 1fr 124px; gap: 10px; padding: 10px 12px; border-bottom: 1px solid var(--cizgi-ince); }
+.yan-yana { display: flex; gap: 6px; align-items: center; } .yan-yana .tus { height: 28px; }
+.saglik-satir { display: flex; align-items: center; gap: 9px; min-height: 33px; padding: 3px 8px 3px 12px; border-bottom: 1px solid rgba(255,255,255,.04); white-space: nowrap; }
+.saglik-satir .adres { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; color: var(--parlak); }
+.saglik-satir .onem { min-width: 82px; }

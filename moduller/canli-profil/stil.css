@@ -1,0 +1,11 @@
+.cp-grafikler { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; padding: 10px; }
+.cp-kart { background: #04030b; border: 1px solid var(--cizgi); border-radius: 5px; padding: 8px 10px; display: grid; gap: 6px; }
+.cp-kart-bas { display: flex; align-items: center; justify-content: space-between; font-size: 11.5px; color: var(--soluk); }
+.cp-kart-bas b { color: var(--parlak); font-size: 12.5px; }
+.cp-svg { width: 100%; height: 148px; display: block; background: linear-gradient(180deg, rgba(109,59,255,.06) 0%, #020106 100%); border-radius: 4px; }
+.cp-lejant { display: flex; gap: 12px; font-size: 11px; color: var(--soluk); }
+.cp-lejant span { display: flex; align-items: center; gap: 5px; }
+.cp-lejant i { width: 8px; height: 8px; border-radius: 2px; display: inline-block; }
+.cp-bulgu-alan { padding: 8px 10px; display: grid; gap: 8px; }
+.cp-bulgu-kart { padding: 8px 10px; background: rgba(255,255,255,.03); border: 1px solid var(--cizgi); border-radius: 4px; display: grid; gap: 4px; }
+@media (max-width: 1180px) { .cp-grafikler { grid-template-columns: 1fr; } }

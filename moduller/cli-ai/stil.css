@@ -1,0 +1,10 @@
+.ai-grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; padding: 8px 10px; }
+.ai-kart { background: #05040d; border: 1px solid var(--cizgi); border-radius: 5px; padding: 9px 11px; display: grid; gap: 7px; align-content: start; min-width: 0; }
+.ai-kart h3 { color: var(--parlak); font-size: 12px; }
+.ai-kod { padding: 7px 9px; background: #000; border: 1px solid rgba(154,126,255,.26); border-radius: 4px; font: 11px/1.45 var(--mono); color: #d6ccff; white-space: pre-wrap; overflow-wrap: anywhere; user-select: text; max-height: 155px; overflow: auto; }
+.ai-satir { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.ai-karar-liste { padding: 10px; display: flex; flex-direction: column; gap: 7px; position: relative; }
+.ai-karar-satir { padding: 8px 10px; border-radius: 5px; background: #080614; border: 1px solid var(--cizgi); display: grid; gap: 4px; }
+.ai-karar-ust { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.ai-karar-ust .simgeli { margin-left: auto; }
+@media (max-width: 1260px) { .ai-grid3 { grid-template-columns: 1fr; } }

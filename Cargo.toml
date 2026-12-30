@@ -1,0 +1,68 @@
+[package]
+name = "code-workbench"
+version = "2.0.0"
+edition = "2024"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/yalnizkodlamaci/CodeWorkbench"
+publish = false
+description = "Yazılım mühendisliği, performans, bellek ve mimari denetim tezgâhı"
+
+[[bin]]
+name = "code-workbench"
+path = "cekirdek/main.rs"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+brotli = "9"
+bytes = "1"
+encoding_rs = "0.8"
+flate2 = "1"
+httparse = "1"
+ignore = "0.4"
+memchr = "2"
+regex = "1"
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"] }
+rustls-platform-verifier = "0.7"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+tauri = { version = "2", features = ["custom-protocol"] }
+tauri-plugin-dialog = "2"
+tauri-plugin-single-instance = "2"
+tauri-plugin-updater = "2"
+time = "0.3"
+tokio = { version = "1", features = ["fs", "io-util", "macros", "net", "process", "rt-multi-thread", "sync", "time"] }
+tokio-rustls = { version = "0.26", default-features = false, features = ["ring", "tls12"] }
+tokio-util = "0.7"
+toml = "1"
+url = "2"
+yaml-rust2 = { version = "0.13.2", default-features = false }
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = [
+  "Win32_Foundation",
+  "Win32_Graphics_Gdi",
+  "Win32_Graphics_GdiPlus",
+  "Win32_Networking_WinSock",
+  "Win32_System_Console",
+  "Win32_System_Diagnostics_ToolHelp",
+  "Win32_System_JobObjects",
+  "Win32_System_LibraryLoader",
+  "Win32_System_ProcessStatus",
+  "Win32_System_SystemInformation",
+  "Win32_System_Threading",
+  "Win32_UI_HiDpi",
+  "Win32_UI_Shell",
+  "Win32_UI_WindowsAndMessaging",
+] }
+
+[profile.release]
+lto = "thin"
+strip = true
+
+[profile.dev.package]
+aho-corasick.opt-level = 3
+memchr.opt-level = 3
+regex-automata.opt-level = 3
+regex-syntax.opt-level = 3

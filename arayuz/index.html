@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Code Workbench</title>
+<link rel="stylesheet" href="/stil.css">
+</head>
+<body>
+<div id="kok">
+  <header class="titlebar">
+    <div class="tb-tabs">
+      <div class="tb-tab" data-tauri-drag-region>
+        <svg class="tb-tab-logo" viewBox="36 36 440 440" aria-hidden="true">
+          <g id="armasi">
+            <rect x="44" y="44" width="424" height="424" rx="92" fill="#0b0724" stroke="#8b62ff" stroke-width="24"/>
+            <path d="M188 158 L108 256 L188 354" fill="none" stroke="#9e7bff" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M324 158 L404 256 L324 354" fill="none" stroke="#7c4dff" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M196 256 L228 256 L248 190 L268 322 L288 256 L316 256" fill="none" stroke="#56d4ff" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+        </svg>
+        <span id="sekme">Code Workbench</span>
+      </div>
+    </div>
+    <div class="tb-drag" data-tauri-drag-region></div>
+    <div class="tb-controls">
+      <button class="tb-winbtn" id="winMin" title="Küçült" aria-label="Küçült">─</button>
+      <button class="tb-winbtn" id="winMax" title="Büyüt / Küçült" aria-label="Büyüt">□</button>
+      <button class="tb-winbtn close" id="winClose" title="Kapat" aria-label="Kapat">✕</button>
+    </div>
+  </header>
+  <div class="topbar">
+    <div class="marka">
+      <svg viewBox="36 36 440 440" aria-hidden="true"><use href="#armasi"/></svg>
+      <span>Code Workbench</span>
+    </div>
+    <div id="ust"></div>
+  </div>
+  <div class="orta">
+    <nav id="menu" aria-label="Modüller"></nav>
+    <main id="sahne"></main>
+  </div>
+  <footer class="statusbar"><span id="durum" role="status"></span><span id="ozet"></span></footer>
+</div>
+<div id="ipucu" role="tooltip" hidden></div>
+<div id="bildirim" role="status" aria-live="polite"></div>
+<script type="module" src="/cekirdek/hatalar.js" data-dugme=".tus, #menu button, .menu-satir button"></script>
+<script type="module" src="/cekirdek/cerceve.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Code Workbench",
+  "version": "2.0.0",
+  "identifier": "com.yalnizkodlamaci.codeworkbench",
+  "build": { "frontendDist": "gen/arayuz" },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "title": "Code Workbench",
+        "visible": false,
+        "width": 1360,
+        "height": 860,
+        "minWidth": 940,
+        "minHeight": 560,
+        "center": true,
+        "preventOverflow": true,
+        "browserAcceleratorKeys": false,
+        "decorations": false,
+        "shadow": false,
+        "backgroundColor": "#000000",
+        "dragDropEnabled": false
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; img-src 'self' data:; connect-src ipc: http://ipc.localhost; object-src 'none'; base-uri 'none'; form-action 'none'"
+    }
+  },
+  "plugins": {
+    "updater": {
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDI4NUQ1NzM2NUFDQUMyRDMKUldUVHdzcGFObGRkS1BoL1ErdFhlZGZCTVlNd3VhRy9vTFcza2tCWHlOWnRnUTVPeVUrS3cwNjcK",
+      "endpoints": ["https://github.com/yalnizkodlamaci/CodeWorkbench/releases/latest/download/latest.json"],
+      "requireSignedVersion": true,
+      "windows": { "installMode": "passive" }
+    }
+  },
+  "bundle": {
+    "active": true,
+    "createUpdaterArtifacts": true,
+    "targets": ["nsis"],
+    "icon": ["icons/icon.png", "icons/icon.ico"],
+    "publisher": "Royhult",
+    "homepage": "https://yalnizkodlamaci.com/code-workbench.html",
+    "shortDescription": "Yazılım mühendisliği, performans ve kalite denetim tezgâhı",
+    "windows": {
+      "webviewInstallMode": { "type": "embedBootstrapper" },
+      "nsis": {
+        "installMode": "currentUser",
+        "languages": ["Turkish", "English"],
+        "installerIcon": "icons/icon.ico",
+        "installerHooks": "kurulum.nsh"
+      }
+    }
+  }
+}

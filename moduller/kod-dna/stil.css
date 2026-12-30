@@ -1,0 +1,12 @@
+.dna-ust { flex: none; padding: 8px 10px; gap: 7px; }
+.dna-chip-list, .dna-oneriler, .dna-etiketler { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.dna-chip { display: inline-flex; align-items: center; gap: 5px; padding: 2px 4px 2px 9px; border-radius: 5px; background: rgba(109,59,255,.18); border: 1px solid rgba(154,126,255,.38); color: var(--parlak); font-size: 11.5px; font-weight: 600; }
+.dna-orta { gap: 3px; }
+.dna-kolon { padding: 10px; display: flex; flex-direction: column; gap: 10px; position: relative; }
+.dna-kart { padding: 10px 12px; border-radius: 5px; background: #080612; border: 1px solid var(--cizgi); display: flex; flex-direction: column; gap: 7px; }
+.dna-kart.iyi { border-color: rgba(53,199,159,.35); background: linear-gradient(180deg, rgba(22,68,55,.22), #070610); }
+.dna-kart.uyari { border-color: rgba(240,143,36,.38); background: linear-gradient(180deg, rgba(70,42,10,.22), #070610); }
+.dna-ul { padding-left: 16px; display: flex; flex-direction: column; gap: 5px; line-height: 1.5; user-select: text; }
+.dna-karantina-satir { padding: 8px 10px; border-radius: 5px; background: #0d0710; border: 1px solid rgba(255,74,114,.28); display: flex; flex-direction: column; gap: 4px; }
+.dna-karantina-satir code { color: #cbb8ff; font-size: 11.5px; }
+.dna-hedef { padding: 6px 8px; border-bottom: 1px solid var(--cizgi); background: #06050e; }

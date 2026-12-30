@@ -1,0 +1,8 @@
+.ys-liste { display: grid; gap: 6px; padding: 10px; }
+.ys-satir { display: grid; grid-template-columns: 76px 1fr 62px 26px; gap: 6px; align-items: center; }
+.ys-alt-satir { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; padding-left: 82px; }
+.ys-kart { padding: 8px; background: rgba(255,255,255,.025); border: 1px solid var(--cizgi); border-radius: 5px; display: grid; gap: 6px; }
+.ys-bulgular { padding: 10px; display: grid; gap: 8px; }
+.ys-bulgu { padding: 8px 10px; background: rgba(255,255,255,.03); border: 1px solid var(--cizgi); border-radius: 4px; display: grid; gap: 4px; }
+.ys-ram-kutu { padding: 9px 12px; margin: 8px 10px 0; background: linear-gradient(90deg, rgba(109,59,255,.16), rgba(56,189,248,.08)); border: 1px solid rgba(154,126,255,.35); border-radius: 5px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.ys-kiyas-kutu { padding: 8px 12px; margin: 8px 10px 0; background: linear-gradient(90deg, rgba(53,199,159,.14), rgba(109,59,255,.12)); border: 1px solid rgba(53,199,159,.38); border-radius: 5px; display: flex; align-items: center; flex-wrap: wrap; gap: 12px; font-weight: 600; }
