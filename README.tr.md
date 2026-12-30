@@ -10,6 +10,8 @@ Kodundaki bellek, async, algoritma ve depolama sorunlarını arayan, çalışan 
 
 Kurulum dosyası imzalı değil, Windows ilk açılışta uyarı gösterebilir.
 
+**Sen de destek olmak istemez misin?** [Buradan başla](#sen-de-destek-ol).
+
 ## Ne yapar?
 
 - **66 kural:** C#/.NET, JavaScript, TypeScript, Node, Rust ve Python. `async void`, `.Result` kilitlenmesi, her çağrıda `new HttpClient()`, döngü içinde sorgu, sınırsız önbellek, iç içe döngü, yarım kalabilecek JSON yazımı, eksik zaman aşımı ve ötekiler.
@@ -65,6 +67,18 @@ cargo build --release
 Program `target\release\code-workbench.exe` olarak çıkar.
 
 `cekirdek/` Rust çekirdeği, `arayuz/` pencere ve ortak bileşenler, `moduller/` altındaki her klasör bir ekran ve onun kurallarıdır.
+
+## Sen de destek ol
+
+Bu programı buraya kadar tek kişi getirdi, yapılacak çok şey var. Kod yazman şart değil: kur, dene, bozulan yeri ya da yanlış çıkan bulguyu [bildir](https://github.com/yalnizkodlamaci/CodeWorkbench/issues).
+
+Kolay başlangıçlar:
+
+- **Yeni kural ekle.** Modülünün `arka.rs` dosyasında `kural!` ile tanımla, `cekirdek/bilgi_bankasi.rs` içinde açıkla. Açıklaması olmayan kural testte kalır.
+- **Yanlış alarmı bildir.** Kuralın adını ve onu tetikleyen satırı yaz.
+- **Arayüzü İngilizceye çevir.** Yazılar `moduller/*/modul.js` ve `arayuz/` içinde. Her kuralın İngilizce başlığı `cekirdek/bilgi_bankasi.rs` dosyasında hazır.
+
+Depoyu fork'la, değişikliğini yap, `cargo test` geçsin, pull request yolla. Büyük bir işse önce issue aç, aynı şeyi iki kişi yapmasın.
 
 ## Gizlilik
 

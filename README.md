@@ -12,6 +12,8 @@ A Windows desktop app that looks for memory, async, algorithm and storage proble
 
 The installer is not code signed, so Windows SmartScreen may warn you the first time.
 
+**Want to help?** [Here is where to start](#help-build-it).
+
 ## What it does
 
 - **66 rules** for C#/.NET, JavaScript, TypeScript, Node, Rust and Python: `async void`, `.Result` deadlocks, `new HttpClient()` per call, queries inside loops, unbounded caches, nested loops, JSON files that can be left half written, missing timeouts and more.
@@ -67,6 +69,18 @@ cargo build --release
 The program is then at `target\release\code-workbench.exe`.
 
 `cekirdek/` is the Rust core, `arayuz/` the window and shared components in plain JavaScript, and every folder under `moduller/` is one screen with its rules.
+
+## Help build it
+
+One person brought it this far, and there is plenty left to do. You don't have to write code: install it, try it, and [open an issue](https://github.com/yalnizkodlamaci/CodeWorkbench/issues) when something breaks or a finding is wrong.
+
+Good places to start:
+
+- **Add a rule.** Define it with `kural!` in the `arka.rs` of its module and describe it in `cekirdek/bilgi_bankasi.rs`. The tests fail if the description is missing.
+- **Report a false alarm.** Send the rule name and the line that triggered it.
+- **Translate the interface to English.** The texts are in `moduller/*/modul.js` and `arayuz/`. Every rule already has an English title in `cekirdek/bilgi_bankasi.rs`.
+
+Fork the repository, make your change, check that `cargo test` passes and send a pull request. For something big, open an issue first so nobody does the same work twice.
 
 ## Privacy
 
